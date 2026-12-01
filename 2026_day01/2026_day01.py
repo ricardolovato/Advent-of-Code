@@ -21,3 +21,6 @@ for current_id, count in common_ids.items():
 print(top_ids[0] * top_ids[1] * top_ids[2])
 
 # 214212750 too high
+# 129518750 correct 
+
+# p2 284756420
